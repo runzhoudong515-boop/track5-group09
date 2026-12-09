@@ -1,0 +1,66 @@
+[
+  {
+    "id": "P1",
+    "title": "Extrinsic Evaluation of Machine Translation Metrics",
+    "abstract": "Automatic machine translation (MT) metrics are widely used to distinguish the quality of machine translation systems across relatively large test sets (system-level evaluation). However, it is unclear if automatic metrics are reliable at distinguishing good translations from bad translations at the sentence level (segment-level evaluation). In this paper, we investigate how useful MT metrics are at detecting the segment-level quality by correlating metrics with how useful the translations are for downstream task. We evaluate the segment-level performance of the most widely used MT metrics (chrF, COMET, BERTScore, etc.) on three downstream cross-lingual tasks (dialogue state tracking, question answering, and semantic parsing). For each task, we only have access to a monolingual task-specific model and a translation model. We calculate the correlation between the metric’s ability to predict a good/bad translation with the success/failure on the final task for the machine translated test sentences. Our experiments demonstrate that all metrics exhibit negligible correlation with the extrinsic evaluation of the downstream outcomes. We also find that the scores provided by neural metrics are not interpretable, in large part due to having undefined ranges. We synthesise our analysis into recommendations for future MT metrics to produce labels rather than scores for more informative interaction between machine translation and multilingual language understanding.",
+    "authors": [
+      "Nikita Moghe",
+      "Tom Sherborne",
+      "Mark J. Steedman",
+      "Alexandra Birch"
+    ],
+    "year": 2023,
+    "venue_raw": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "venue": "ACL",
+    "doi": "10.18653/v1/2023.acl-long.730",
+    "source": "OpenAlex",
+    "record_url": "https://api.openalex.org/works/W4385571265",
+    "url": "https://aclanthology.org/2023.acl-long.730/",
+    "publication_url": "https://aclanthology.org/2023.acl-long.730/",
+    "link_status": "verified_paper",
+    "checked_at": "2026-12-08T09:19:10+00:00"
+  },
+  {
+    "id": "P2",
+    "title": "Neural Machine Translation for Mathematical Formulae",
+    "abstract": "We tackle the problem of neural machine translation of mathematical formulae between ambiguous presentation languages and unambiguous content languages. Compared to neural machine translation on natural language, mathematical formulae have a much smaller vocabulary and much longer sequences of symbols, while their translation requires extreme precision to satisfy mathematical information needs. In this work, we perform the tasks of translating from LaTeX to Mathematica as well as from LaTeX to semantic LaTeX. While recurrent, recursive, and transformer networks struggle with preserving all contained information, we find that convolutional sequence-to-sequence networks achieve 95.1% and 90.7% exact matches, respectively.",
+    "authors": [
+      "Felix Petersen",
+      "Moritz Schubotz",
+      "André Greiner-Petter",
+      "Béla Gipp"
+    ],
+    "year": 2023,
+    "venue_raw": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "venue": "ACL",
+    "doi": "10.18653/v1/2023.acl-long.645",
+    "source": "OpenAlex",
+    "record_url": "https://api.openalex.org/works/W4385565471",
+    "url": "https://aclanthology.org/2023.acl-long.645/",
+    "publication_url": "https://aclanthology.org/2023.acl-long.645/",
+    "link_status": "verified_paper",
+    "checked_at": "2026-12-08T09:19:10+00:00"
+  },
+  {
+    "id": "P3",
+    "title": "Considerations for meaningful sign language machine translation based on glosses",
+    "abstract": "Automatic sign language processing is gaining popularity in Natural Language Processing (NLP) research (Yin et al., 2021). In machine translation (MT) in particular, sign language translation based on glosses is a prominent approach. In this paper, we review recent works on neural gloss translation. We find that limitations of glosses in general and limitations of specific datasets are not discussed in a transparent manner and that there is no common standard for evaluation. To address these issues, we put forward concrete recommendations for future research on gloss translation. Our suggestions advocate awareness of the inherent limitations of gloss-based approaches, realistic datasets, stronger baselines and convincing evaluation.",
+    "authors": [
+      "Mathias Müller",
+      "Zifan Jiang",
+      "Amit Moryossef",
+      "Annette Rios",
+      "Sarah Ebling"
+    ],
+    "year": 2023,
+    "venue_raw": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)",
+    "venue": "ACL",
+    "doi": "10.18653/v1/2023.acl-short.60",
+    "source": "OpenAlex",
+    "record_url": "https://api.openalex.org/works/W4385571721",
+    "url": "https://aclanthology.org/2023.acl-short.60/",
+    "publication_url": "https://aclanthology.org/2023.acl-short.60/",
+    "link_status": "verified_paper",
+    "checked_at": "2026-12-08T09:19:10+00:00"
+  }
+]

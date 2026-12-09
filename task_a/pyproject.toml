@@ -1,0 +1,9 @@
+[project]
+name = "track5-paper-search"
+version = "1.0.0"
+description = "Venue-aware literature retrieval for Track 5, task A"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.uv]
+package = false

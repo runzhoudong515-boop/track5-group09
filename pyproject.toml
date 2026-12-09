@@ -1,0 +1,13 @@
+[project]
+name = "track5-grounded-draft"
+version = "1.0.0"
+description = "Track 5: grounded research drafts that don't read like AI (A retrieval -> B draft -> C rewrite -> GPTZero)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.40",
+    "python-dotenv>=1.0",
+]
+
+[tool.uv]
+package = false

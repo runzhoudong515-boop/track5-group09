@@ -1,0 +1,109 @@
+[
+  {
+    "title": "Subset Retrieval Nearest Neighbor Machine Translation",
+    "abstract": "k-nearest-neighbor machine translation (kNN-MT) (Khandelwal et al., 2021) boosts the translation performance of trained neural machine translation (NMT) models by incorporating example-search into the decoding algorithm. However, decoding is seriously time-consuming, i.e., roughly 100 to 1,000 times slower than standard NMT, because neighbor tokens are retrieved from all target tokens of parallel data in each timestep. In this paper, we propose “Subset kNN-MT”, which improves the decoding speed of kNN-MT by two methods: (1) retrieving neighbor target tokens from a subset that is the set of neighbor sentences of the input sentence, not from all sentences, and (2) efficient distance computation technique that is suitable for subset neighbor search using a look-up table. Our proposed method achieved a speed-up of up to 132.2 times and an improvement in BLEU score of up to 1.6 compared with kNN-MT in the WMT’19 De-En translation task and the domain adaptation tasks in De-En and En-Ja.",
+    "authors": [
+      "Hiroyuki Deguchi",
+      "Taro Watanabe",
+      "Yusuke Matsui",
+      "Masao Utiyama",
+      "Hideki Tanaka",
+      "Eiichiro Sumita"
+    ],
+    "year": 2023,
+    "venue": "ACL",
+    "venue_raw": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "doi": "10.18653/v1/2023.acl-long.10",
+    "url": "https://aclanthology.org/2023.acl-long.10/",
+    "source": "ACL Anthology"
+  },
+  {
+    "title": "kNN-TL: k-Nearest-Neighbor Transfer Learning for Low-Resource Neural Machine Translation",
+    "abstract": "Transfer learning has been shown to be an effective technique for enhancing the performance of low-resource neural machine translation (NMT). This is typically achieved through either fine-tuning a child model with a pre-trained parent model, or by utilizing the out- put of the parent model during the training of the child model. However, these methods do not make use of the parent knowledge during the child inference, which may limit the translation performance. In this paper, we propose a k-Nearest-Neighbor Transfer Learning (kNN-TL) approach for low-resource NMT, which leverages the parent knowledge throughout the entire developing process of the child model. Our approach includes a parent-child representation alignment method, which ensures consistency in the output representations between the two models, and a child-aware datastore construction method that improves inference efficiency by selectively distilling the parent datastore based on relevance to the child model. Experimental results on four low-resource translation tasks show that kNN-TL outperforms strong baselines. Extensive analyses further demonstrate the effectiveness of our approach. Code and scripts are freely available at https://github.com/NLP2CT/kNN-TL.",
+    "authors": [
+      "Shudong Liu (刘树东)",
+      "Xuebo Liu",
+      "Derek F. Wong (黄辉)",
+      "Zhaocong Li",
+      "Wenxiang Jiao",
+      "Lidia S. Chao",
+      "Min Zhang"
+    ],
+    "year": 2023,
+    "venue": "ACL",
+    "venue_raw": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "doi": "10.18653/v1/2023.acl-long.105",
+    "url": "https://aclanthology.org/2023.acl-long.105/",
+    "source": "ACL Anthology"
+  },
+  {
+    "title": "Bridging the Domain Gaps in Context Representations for k-Nearest Neighbor Neural Machine Translation",
+    "abstract": "k-Nearest neighbor machine translation (kNN-MT) has attracted increasing attention due to its ability to non-parametrically adapt to new translation domains. By using an upstream NMT model to traverse the downstream training corpus, it is equipped with a datastore containing vectorized key-value pairs, which are retrieved during inference to benefit translation.However, there often exists a significant gap between upstream and downstream domains, which hurts the datastore retrieval and the final translation quality.To deal with this issue, we propose a novel approach to boost the datastore retrieval of kNN-MT by reconstructing the original datastore.Concretely, we design a reviser to revise the key representations, making them better fit for the downstream domain. The reviser is trained using the collected semantically-related key-queries pairs, and optimized by two proposed losses: one is the key-queries semantic distance ensuring each revised key representation is semantically related to its corresponding queries, and the other is an L2-norm loss encouraging revised key representations to effectively retain the knowledge learned by the upstream NMT model. Extensive experiments on domain adaptation tasks demonstrate that our method can effectively boost the datastore retrieval and translation quality of kNN-MT.Our code is available at https://github.com/DeepLearnXMU/Revised-knn-mt.",
+    "authors": [
+      "Zhiwei Cao",
+      "Baosong Yang",
+      "Huan Lin",
+      "Suhang Wu",
+      "Xiangpeng Wei",
+      "Dayiheng Liu",
+      "Jun Xie",
+      "Min Zhang",
+      "Jinsong Su"
+    ],
+    "year": 2023,
+    "venue": "ACL",
+    "venue_raw": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "doi": "10.18653/v1/2023.acl-long.321",
+    "url": "https://aclanthology.org/2023.acl-long.321/",
+    "source": "ACL Anthology"
+  },
+  {
+    "title": "INK: Injecting kNN Knowledge in Nearest Neighbor Machine Translation",
+    "abstract": "Neural machine translation has achieved promising results on many translation tasks. However, previous studies have shown that neural models induce a non-smooth representation space, which harms its generalization results. Recently, kNN-MT has provided an effective paradigm to smooth the prediction based on neighbor representations during inference. Despite promising results, kNN-MT usually requires large inference overhead. We propose an effective training framework INK to directly smooth the representation space via adjusting representations of kNN neighbors with a small number of new parameters. The new parameters are then used to refresh the whole representation datastore to get new kNN knowledge asynchronously. This loop keeps running until convergence. Experiments on four benchmark datasets show that INK achieves average gains of 1.99 COMET and 1.0 BLEU, outperforming the state-of-the-art kNN-MT system with 0.02x memory space and 1.9x inference speedup.",
+    "authors": [
+      "Wenhao Zhu",
+      "Jingjing Xu",
+      "Shujian Huang (黄书剑)",
+      "Lingpeng Kong",
+      "Jiajun Chen"
+    ],
+    "year": 2023,
+    "venue": "ACL",
+    "venue_raw": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "doi": "10.18653/v1/2023.acl-long.888",
+    "url": "https://aclanthology.org/2023.acl-long.888/",
+    "source": "ACL Anthology"
+  },
+  {
+    "title": "Detecting and Mitigating Hallucinations in Machine Translation: Model Internal Workings Alone Do Well, Sentence Similarity Even Better",
+    "abstract": "While the problem of hallucinations in neural machine translation has long been recognized, so far the progress on its alleviation is very little. Indeed, recently it turned out that without artificially encouraging models to hallucinate, previously existing methods fall short and even the standard sequence log-probability is more informative. It means that internal characteristics of the model can give much more information than we expect, and before using external models and measures, we first need to ask: how far can we go if we use nothing but the translation model itself ? We propose to use a method that evaluates the percentage of the source contribution to a generated translation. Intuitively, hallucinations are translations “detached” from the source, hence they can be identified by low source contribution. This method improves detection accuracy for the most severe hallucinations by a factor of 2 and is able to alleviate hallucinations at test time on par with the previous best approach that relies on external models. Next, if we move away from internal model characteristics and allow external tools, we show that using sentence similarity from cross-lingual embeddings further improves these results. We release the code of our experiments.",
+    "authors": [
+      "David Dale",
+      "Elena Voita",
+      "Loic Barrault",
+      "Marta R. Costa-jussà"
+    ],
+    "year": 2023,
+    "venue": "ACL",
+    "venue_raw": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "doi": "10.18653/v1/2023.acl-long.3",
+    "url": "https://aclanthology.org/2023.acl-long.3/",
+    "source": "ACL Anthology"
+  },
+  {
+    "title": "Optimal Transport for Unsupervised Hallucination Detection in Neural Machine Translation",
+    "abstract": "Neural machine translation (NMT) has become the de-facto standard in real-world machine translation applications. However, NMT models can unpredictably produce severely pathological translations, known as hallucinations, that seriously undermine user trust. It becomes thus crucial to implement effective preventive strategies to guarantee their proper functioning. In this paper, we address the problem of hallucination detection in NMT by following a simple intuition: as hallucinations are detached from the source content, they exhibit encoder-decoder attention patterns that are statistically different from those of good quality translations. We frame this problem with an optimal transport formulation and propose a fully unsupervised, plug-in detector that can be used with any attention-based NMT model. Experimental results show that our detector not only outperforms all previous model-based detectors, but is also competitive with detectors that employ external models trained on millions of samples for related tasks such as quality estimation and cross-lingual sentence similarity.",
+    "authors": [
+      "Nuno M. Guerreiro",
+      "Pierre Colombo",
+      "Pablo Piantanida",
+      "André F. T. Martins"
+    ],
+    "year": 2023,
+    "venue": "ACL",
+    "venue_raw": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "doi": "10.18653/v1/2023.acl-long.770",
+    "url": "https://aclanthology.org/2023.acl-long.770/",
+    "source": "ACL Anthology"
+  }
+]

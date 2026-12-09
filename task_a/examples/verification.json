@@ -1,0 +1,241 @@
+[
+  {
+    "query": {
+      "topic": "machine translation",
+      "venue": "ACL",
+      "limit": 3,
+      "year_from": 2023,
+      "year_to": 2023,
+      "source": "auto",
+      "verify": true
+    },
+    "papers": [
+      {
+        "id": "P1",
+        "title": "Extrinsic Evaluation of Machine Translation Metrics",
+        "year": 2023,
+        "source": "OpenAlex",
+        "url": "https://aclanthology.org/2023.acl-long.730/",
+        "link_status": "verified_paper",
+        "checked_at": "2026-12-08T09:19:10+00:00"
+      },
+      {
+        "id": "P2",
+        "title": "Neural Machine Translation for Mathematical Formulae",
+        "year": 2023,
+        "source": "OpenAlex",
+        "url": "https://aclanthology.org/2023.acl-long.645/",
+        "link_status": "verified_paper",
+        "checked_at": "2026-12-08T09:19:10+00:00"
+      },
+      {
+        "id": "P3",
+        "title": "Considerations for meaningful sign language machine translation based on glosses",
+        "year": 2023,
+        "source": "OpenAlex",
+        "url": "https://aclanthology.org/2023.acl-short.60/",
+        "link_status": "verified_paper",
+        "checked_at": "2026-12-08T09:19:10+00:00"
+      }
+    ],
+    "providers": [
+      "openalex"
+    ],
+    "rejected": {
+      "venue": 1
+    },
+    "warnings": [
+      "semantic: HTTP 429"
+    ]
+  },
+  {
+    "query": {
+      "topic": "diffusion models",
+      "venue": "NeurIPS",
+      "limit": 2,
+      "year_from": null,
+      "year_to": null,
+      "source": "openalex",
+      "verify": true
+    },
+    "papers": [
+      {
+        "id": "P1",
+        "title": "Variational Diffusion Models",
+        "year": 2021,
+        "source": "OpenAlex",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/b578f2a52a0229873fefc2a4b06377fa-Abstract.html",
+        "link_status": "verified_paper",
+        "checked_at": "2026-12-08T09:19:12+00:00"
+      },
+      {
+        "id": "P2",
+        "title": "Large Language Diffusion Models",
+        "year": 2025,
+        "source": "OpenAlex",
+        "url": "https://api.openalex.org/works/W4407679583",
+        "link_status": "verified_catalogue",
+        "checked_at": "2026-12-08T09:19:12+00:00"
+      }
+    ],
+    "providers": [
+      "openalex"
+    ],
+    "rejected": {
+      "duplicate": 1
+    },
+    "warnings": [
+      "Some links open catalogue metadata only. See link_status and publication_url."
+    ]
+  },
+  {
+    "query": {
+      "topic": "graph neural networks",
+      "venue": "ICML",
+      "limit": 2,
+      "year_from": null,
+      "year_to": null,
+      "source": "openalex",
+      "verify": true
+    },
+    "papers": [
+      {
+        "id": "P1",
+        "title": "Position-aware Graph Neural Networks",
+        "year": 2019,
+        "source": "OpenAlex",
+        "url": "https://proceedings.mlr.press/v97/you19b.html",
+        "link_status": "verified_paper",
+        "checked_at": "2026-12-08T09:19:14+00:00"
+      },
+      {
+        "id": "P2",
+        "title": "Continuous Graph Neural Networks",
+        "year": 2020,
+        "source": "OpenAlex",
+        "url": "https://proceedings.mlr.press/v119/xhonneux20a.html",
+        "link_status": "verified_paper",
+        "checked_at": "2026-12-08T09:19:14+00:00"
+      }
+    ],
+    "providers": [
+      "openalex"
+    ],
+    "rejected": {},
+    "warnings": []
+  },
+  {
+    "query": {
+      "topic": "image segmentation",
+      "venue": "CVPR",
+      "limit": 2,
+      "year_from": null,
+      "year_to": null,
+      "source": "openalex",
+      "verify": true
+    },
+    "papers": [
+      {
+        "id": "P1",
+        "title": "PointRend: Image Segmentation As Rendering",
+        "year": 2020,
+        "source": "OpenAlex",
+        "url": "https://api.openalex.org/works/W2995079705",
+        "link_status": "verified_catalogue",
+        "checked_at": "2026-12-08T09:19:16+00:00"
+      },
+      {
+        "id": "P2",
+        "title": "Image Segmentation Using Text and Image Prompts",
+        "year": 2022,
+        "source": "OpenAlex",
+        "url": "https://api.openalex.org/works/W4312420092",
+        "link_status": "verified_catalogue",
+        "checked_at": "2026-12-08T09:19:16+00:00"
+      }
+    ],
+    "providers": [
+      "openalex"
+    ],
+    "rejected": {
+      "venue": 6
+    },
+    "warnings": [
+      "Some links open catalogue metadata only. See link_status and publication_url."
+    ]
+  },
+  {
+    "query": {
+      "topic": "machine translation",
+      "venue": "ACL",
+      "limit": 6,
+      "year_from": null,
+      "year_to": null,
+      "source": "demo",
+      "verify": true
+    },
+    "papers": [
+      {
+        "id": "P1",
+        "title": "Subset Retrieval Nearest Neighbor Machine Translation",
+        "year": 2023,
+        "source": "ACL Anthology",
+        "url": "https://aclanthology.org/2023.acl-long.10/",
+        "link_status": "verified_paper",
+        "checked_at": "2026-12-08T09:19:18+00:00"
+      },
+      {
+        "id": "P2",
+        "title": "kNN-TL: k-Nearest-Neighbor Transfer Learning for Low-Resource Neural Machine Translation",
+        "year": 2023,
+        "source": "ACL Anthology",
+        "url": "https://aclanthology.org/2023.acl-long.105/",
+        "link_status": "verified_paper",
+        "checked_at": "2026-12-08T09:19:18+00:00"
+      },
+      {
+        "id": "P3",
+        "title": "Bridging the Domain Gaps in Context Representations for k-Nearest Neighbor Neural Machine Translation",
+        "year": 2023,
+        "source": "ACL Anthology",
+        "url": "https://aclanthology.org/2023.acl-long.321/",
+        "link_status": "verified_paper",
+        "checked_at": "2026-12-08T09:19:18+00:00"
+      },
+      {
+        "id": "P4",
+        "title": "INK: Injecting kNN Knowledge in Nearest Neighbor Machine Translation",
+        "year": 2023,
+        "source": "ACL Anthology",
+        "url": "https://aclanthology.org/2023.acl-long.888/",
+        "link_status": "verified_paper",
+        "checked_at": "2026-12-08T09:19:18+00:00"
+      },
+      {
+        "id": "P5",
+        "title": "Detecting and Mitigating Hallucinations in Machine Translation: Model Internal Workings Alone Do Well, Sentence Similarity Even Better",
+        "year": 2023,
+        "source": "ACL Anthology",
+        "url": "https://aclanthology.org/2023.acl-long.3/",
+        "link_status": "verified_paper",
+        "checked_at": "2026-12-08T09:19:20+00:00"
+      },
+      {
+        "id": "P6",
+        "title": "Optimal Transport for Unsupervised Hallucination Detection in Neural Machine Translation",
+        "year": 2023,
+        "source": "ACL Anthology",
+        "url": "https://aclanthology.org/2023.acl-long.770/",
+        "link_status": "verified_paper",
+        "checked_at": "2026-12-08T09:19:19+00:00"
+      }
+    ],
+    "providers": [
+      "demo"
+    ],
+    "rejected": {},
+    "warnings": [
+      "Demo only: six ACL 2023 machine translation papers. No live search."
+    ]
+  }
+]

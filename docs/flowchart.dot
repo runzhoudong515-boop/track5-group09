@@ -1,0 +1,18 @@
+digraph track5 {
+  rankdir=TB; bgcolor="white"; nodesep=0.35; ranksep=0.45;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, fillcolor="#EEF2F7", color="#5B6B82"];
+  edge [fontname="Helvetica", fontsize=9, color="#5B6B82"];
+  user [label="User (app.py)\ntopic · venue · limit", fillcolor="#FFF4D6"];
+  A [label="A · paper_search\nSemantic Scholar → OpenAlex\nvenue/year filter · link check"];
+  stopA [label="Stop: no papers\n(show warnings)", shape=note, fillcolor="#FDE2E2"];
+  B [label="B · draft_generator\nStructured Outputs\n6 sections, cites only P#"];
+  stopB [label="Stop: DraftError\n(unknown cite / missing section)", shape=note, fillcolor="#FDE2E2"];
+  C1 [label="C1 · paraphrase ×k"]; C2 [label="C2 · scrub flagged\nAI phrases"]; C3 [label="C3 · paragraph\nrewrite"];
+  G [label="Citation guard\nsame [P#] multiset?\nelse fall back a stage", shape=diamond, fillcolor="#E3F1E6"];
+  Z [label="GPTZero (manual)\nAdvanced Scan 5.0b", fillcolor="#FFF4D6"];
+  E [label="Evidence\nscores.json · screenshots\noutputs/*.md"];
+  {rank=same; A; stopA;} {rank=same; B; stopB;} {rank=same; C1; C2; C3;}
+  user -> A; A -> stopA [label="0 papers", style=dashed]; A -> B [label="papers P1..Pn"];
+  B -> stopB [label="invalid", style=dashed]; B -> C1 [label="draft.json"];
+  C1 -> C2 -> C3 -> G; G -> Z [label="final text"]; Z -> E; Z -> C2 [label="still high: revise", style=dashed];
+}

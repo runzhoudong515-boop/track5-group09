@@ -1,0 +1,9 @@
+{
+  "name": "humanizer",
+  "source": "https://github.com/Aboudjem/humanizer-skill",
+  "path": "skills/humanizer/SKILL.md",
+  "license": "MIT",
+  "stars_at_fetch": 342,
+  "fetched": "2026-12-09",
+  "note": "Prompt-only skill: 55 AI-writing patterns, voice profiles, burstiness/perplexity guidance."
+}
